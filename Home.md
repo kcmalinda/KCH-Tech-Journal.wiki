@@ -1,4 +1,4 @@
-#  KC's Tech Journal
+#  KCMalinda Hlordsz's Tech Journal
 ## Course Journal
 
 * [[NET-150-02]]
