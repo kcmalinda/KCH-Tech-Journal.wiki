@@ -11,4 +11,4 @@
 - Fortunately, I had no problems with the lab.
 
 - In the link above, I added all my questions at the bottom of the document. Everyone who has the link has access to view it.
-If you'd prefer I put all the questions here, I will. 
+If you'd prefer I put all the questions here, I will. Cited sources are on the document as well.
