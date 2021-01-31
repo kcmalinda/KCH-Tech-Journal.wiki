@@ -1,10 +1,14 @@
-**I will add something here as soon as I am done.**
+
+[Lab1-1 document](https://docs.google.com/document/d/1CFc0J7CUTeo7wEt19s_DDqfR7IG1pvylFdJpdafzuZA/edit?usp=sharing)
 
 
-A brief (one sentence) summary describing what you did in the lab:
 
-Any commands or instructions that you found useful and will need to use again in the future:
+- I used cmd prompt to test out commands and understand what each command does (as seen in the document).
 
-Any problems you ran into during the lab, and what troubleshooting steps you took to fix them:
 
-Individual labs will also contain specific items to include or questions to answer within your tech journal:
+- I am not sure of what commands I'll use, but I think I will use ping eventually.
+
+- Fortunately, I had no problems with the lab.
+
+- In the link above, I added all my questions at the bottom of the document. Everyone who has the link has access to view it.
+If you'd prefer I put all the questions here, I will. 
