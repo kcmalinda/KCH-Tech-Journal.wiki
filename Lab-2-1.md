@@ -3,10 +3,10 @@
 
 
 
-1. I downloaded Packet Tracer to deploy and cable devices and ping within Packet Tracer. 
+- I downloaded Packet Tracer to deploy and cable devices and ping within Packet Tracer. 
 
-2. All of the instructions were useful, but I plan to use Packet tracer to practice deploying and cabling devices.
+- All of the instructions were useful, but I plan to use Packet tracer to practice deploying and cabling devices.
 
-3. Fortunately, I had no problems with the lab.
+- Fortunately, I had no problems with the lab.
 
-4. All of the "specific questions" about the lab are added to the document above. 
+- All of the "specific questions" about the lab are added to the document above. 
