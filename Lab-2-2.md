@@ -3,16 +3,8 @@
 
 
 
-- 
-- 
-- 
-- 
+- I used command prompt to find my default gateway IP address and used Wireshark to get my MAC addresses. 
+- I will use the command *ping* and *ipconfig /all* in the future. 
+- The only problems I had were the questions. I just did not understand them, but I got help to figure it out. 
+- All the specific questions for this lab are at the bottom of the linked document.
 
-
-A brief (one sentence) summary describing what you did in the lab.
-
-Any commands or instructions that you found useful and will need to use again in the future.
-
-Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
-
-Individual labs will also contain specific items to include or questions to answer within your tech journal.
