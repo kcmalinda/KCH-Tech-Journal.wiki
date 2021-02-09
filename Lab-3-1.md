@@ -7,7 +7,7 @@
 
 - All of the instructions were useful, but 'netsh interface ip delete arpcache' was a useful command.
 
-- Fortunately, I had no problems with the lab (just a few questions, but I set up an appointment for office hours).
+- Fortunately, I had no problems with the lab (just a few questions, but I set up an appointment to get help during office hours).
 
 - All of the "specific questions" about the lab are added to the document above. 
 
