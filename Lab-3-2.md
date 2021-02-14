@@ -1,12 +1,4 @@
-
-# THIS WEBPAGE IS UNDER CONSTRUCTION
-
-
-
-
-
-
-**[Lab3-2 document]()**
+**[Lab3-2 document](https://docs.google.com/document/d/18z6AdCxxe0i4BEPHk8vTylKOUWr9o0tiLR_P5glBtCg/edit?usp=sharing)**
 
 
 
