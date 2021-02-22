@@ -2,26 +2,12 @@
 
 
 
-- 
+- In this lab, I configure and observe a simple routed network using Packet tracer simulation mode. 
 
-- 
-- 
+- All commands/instructions were useful. Ping command was useful.  
+
+- The first problem I encountered was my own mistake with typing the wrong IP addresses. But I do have a few questions about part two using the simulator. I was just confused about the MAC source and destination addresses. I will ask some questions when I go to office hours. 
 
 - All of the "specific questions" about the lab are added to the document above. 
 
 ---
-
-
-
-
-
-
-
-
-A brief (one sentence) summary describing what you did in the lab.
-
-Any commands or instructions that you found useful and will need to use again in the future.
-
-Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
-
-Individual labs will also contain specific items to include or questions to answer within your tech journal.
