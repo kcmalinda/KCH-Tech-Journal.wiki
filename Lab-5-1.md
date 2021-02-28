@@ -5,7 +5,7 @@
 
 3. I tried to go through the slideshow when I had an issue with the lab. I also went to get help, but I found another way to translate the IP address into binary. Other than that, all the special instructions or explanations are better explained below. 
 
-**"Special items to add to my tech journal:"**
+***Special items to add to my tech journal:***
 
 **4.How do you convert a single octet within an IP address to binary?**
 
