@@ -18,13 +18,13 @@ To convert a single octet within an IP address to binary, let's start with a num
 
 0   1  0  1  0 0 1 0 -> _01010010_
 
-84 cannot subtract 128
-84 can subtract 64
-18 cannot subtract 32
-18 can subtract 16
-2 cannot subtract 8 OR 4
-2 can subtract 2
-1 cannot subtract 2
+84 cannot subtract 128, 
+84 can subtract 64, 
+18 cannot subtract 32, 
+18 can subtract 16, 
+2 cannot subtract 8 OR 4, 
+2 can subtract 2, 
+1 cannot subtract 2.
 
 **6. How do you find the network and host ID within an IP address?**
 
