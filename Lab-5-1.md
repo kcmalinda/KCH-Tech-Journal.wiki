@@ -1,7 +1,7 @@
 
 1. In this lab I translated octets from an IP address into binary, used slash notation, and identified the host and network IDs. 
 
-2. All instructions were useful. I just needed extra help with the lab. I think I need more practice, but I'll get the hang of it. 
+2. All instructions were useful. I just needed extra help with the lab. I think I need more practice, but I'll get the hang of it. I need to work on question #6 more.
 
 3. I tried to go through the slideshow when I had an issue with the lab. I also went to get help, but I found another way to translate the IP address into binary. Other than that, all the special instructions or explanations are better explained below. 
 
