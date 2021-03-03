@@ -7,7 +7,7 @@
 
 ***Special items to add to my tech journal:***
 
-**4.How do you convert a single octet within an IP address to binary?**
+**4. How do you convert a single octet within an IP address to binary?**
 
 To convert a single octet within an IP address to binary, let's start with a number, 82. First, we start with 2 and raise it to the power of 6, this equals 64, which is under 82. Then, subtract 64 from 82. 82-64 = 18. 2^4 is 16, which is under 18. 18-16 = 2. 2^1 = 2, 2-2 = 0. 
 
