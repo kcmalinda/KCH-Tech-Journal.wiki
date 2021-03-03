@@ -21,4 +21,4 @@ After doing all of this, your starting subnetwork address is 192.25.10.0. Your s
 
   b). The range of usable IP addresses?
 
-**The lowest host address will start at 192.25.10.1 (.1 higher than the subnetwork address) and increment by .32. The highest host address will start at 192.25.10.30 (.01 lower than the broadcast address). 
+**The lowest host address will start at 192.25.10.1 (.1 higher than the subnetwork address) and increment by .32. The highest host address will start at 192.25.10.30 (.01 lower than the broadcast address).**
