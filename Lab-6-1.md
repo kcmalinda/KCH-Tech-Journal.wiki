@@ -9,5 +9,5 @@
 
 5. If you must support X equal-sized subnets, how many bits do you need in your subnet ID?
 
-If I started with a /24, if you increment the subnet by 2 this allows 1/4 of the hosts per subnet. 2^3 = 8. If I needed 8 equal-sized subnets, I would need 3 bits in my subnet id. 
+**If I started with a /24, if you increment the subnet by 2 this allows 1/4 of the hosts per subnet. 2^3 = 8. If I needed 8 equal-sized subnets, I would need 3 bits in my subnet id.**
 
