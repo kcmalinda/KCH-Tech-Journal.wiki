@@ -1,3 +1,4 @@
+**[Lab6-2 document](https://docs.google.com/document/d/14GELn5NFkpNOx9oqIJIeIWQiB8geF1QMieefaMET7_M/edit?usp=sharing)**
 
 1. A brief (one sentence) summary describing what you did in the lab.
 
