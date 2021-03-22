@@ -2,7 +2,7 @@
 
 **EXTRA CREDIT**
 
-1. Using the simplified model of the Skiff and Foster 202 Labs, I was able to ping the Foster PC to the Burlington Telecom sever and see the sh IP nat translations ouput.
+1. Using the simplified model of the Skiff and Foster 202 Labs, I was able to ping the Foster PC to the Burlington Telecom sever and see the sh IP nat translations output.
 
 2. I used ping and to get to Router(config)#, click enter, type in enable, type config t. 
 
