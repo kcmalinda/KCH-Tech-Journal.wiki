@@ -6,6 +6,6 @@
 
 2. I used ping and to get to Router(config)#, click enter, type in enable, type config t. 
 
-3. I had no issues. 
+3. I had no issues with this lab.
 
 4. This was an extra credit lab. 
