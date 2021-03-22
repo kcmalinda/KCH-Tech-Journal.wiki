@@ -1,9 +1,10 @@
 **[Lab 8-1 document](https://docs.google.com/document/d/1javo2E7da_1017cHaFi5i0bGCc2njOTwVZ9_-6hjcnk/edit?usp=sharing)**
 
-A brief (one sentence) summary describing what you did in the lab.
+1. I tested network connectivity using ping, traced a route using Windows Tracert, and compared Traceroute Results. 
 
-Any commands or instructions that you found useful and will need to use again in the future.
+2. I used ping and tracert. **tracert** <destination network name or end device address>  (Microsoft Windows systems) || **traceroute** <destination network name or end device address> (Unix and similar systems), 
 
-Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
+3. I just had an issue finding the owner of the network for question #4, but I will ask during class. 
 
-Individual labs will also contain specific items to include or questions to answer within your tech journal.
+4. Individual labs will also contain specific items to include or questions to answer within your tech journal.
+al.
