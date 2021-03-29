@@ -8,5 +8,5 @@
 
 4. All of the "specific questions" about the lab are added to the document above. 
 
-THIS PAGE IS NOT COMPLETE
+***THIS PAGE IS NOT COMPLETE***
 
