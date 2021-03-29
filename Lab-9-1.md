@@ -6,6 +6,5 @@
 
 3. Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
 
-4. Individual labs will also contain specific items to include or questions to answer within your tech journal.
-
+4. All of the "specific questions" about the lab are added to the document above. 
 
