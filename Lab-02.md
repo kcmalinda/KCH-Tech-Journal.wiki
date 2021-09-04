@@ -1,12 +1,3 @@
-A brief (one sentence) summary describing what you did in the lab.
-
-Any commands or instructions that you found useful and will need to use again in the future.
-
-Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
-
-Individual labs will also contain specific items to include or questions to answer within your tech journal.
-
-
 _****DNS + ADDS Role (SYS255)****_
 
 In this lab, I configured a system on a Windows Server 2019 virtual machine that provides domain name and active directory services for the 10.0.5.0/24 network. 
