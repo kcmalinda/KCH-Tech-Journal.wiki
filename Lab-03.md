@@ -14,4 +14,4 @@ In this lab, I configured a system on a Windows Server 2019 virtual machine that
 
 3. Any problems I ran into were small, but mostly because I missed steps on accident or forgot to add a certain user to a group. I also just generally had trouble knowing which virtual machine was which. 
 
-[LAB-02](https://docs.google.com/document/d/1SvRtI2K1UF3lgpTUp_p_KTlKsEXbsXOXYDjPVvdyN6Q/edit)
+[LAB-03](https://docs.google.com/document/d/1BxtpqyeHNTQl99wiD8XSI2uJan7JMWQNXyyADPB_FQI/edit?usp=sharing)
