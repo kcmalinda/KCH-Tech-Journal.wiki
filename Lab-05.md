@@ -11,4 +11,5 @@ In this lab, I created an organizational unit (OU) in our domain, created a grou
 **EXTRAS:**
 Cited Sources (used for definitions of the commands):
 - “How to Use Gpresult Command to Check Group Policy.” Software Testing Help, 27 Aug. 2021, www.softwaretestinghelp.com/gpresult-command/. 
-- “The Sysadmins.” The Sysadmins - Tips and Tricks from the Sysadmins, TOM@THESYSADMINS.CO.UK, June 2014, blog.thesysadmins.co.uk/group-policy-gpresult-examples.html#:~:text=GPResult%20is%20a%20command%2Dline,been%20applied%20and%20their%20settings. 
+
+- “The Sysadmins.” The Sysadmins - Tips and Tricks from the Sysadmins, TOM@THESYSADMINS.CO.UK, June 2014, blog.thesysadmins.co.uk/group-policy-gpresult-examples.html#:~:text=GPResult%20is%20a%20command%2Dline,been%20applied%20and%20their%20settings.
