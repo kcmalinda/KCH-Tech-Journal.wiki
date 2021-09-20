@@ -1,9 +1,9 @@
 _****A Deeper Look at DNS****_
 
-In this lab, I created an organizational unit (OU) in our domain, created a group policy that enforce various options and applied these settings to the groups and computers in the created OU. 
+In this lab, I use Wireshark to take a deeper look at DNS. This is important because DNS problems are typically the reason for administration challenges. 
 
-2.  gpresult /r (command-line that shows you what group policy objects have been applied and their settings) ("The sysadmins, 2014"), gpupdate /force (used to force the update of group policies that are applied by you/company of some-sort), gpresult /scope computer /r (scope command can be used to derive the require information from the remote end computer and user in the network). ("How to Use Gpresult...2021").
+2.  Using the filter bar above (in many of the deliverbale photos on the document below) 'udp port ==53' and 'DNS' were both used to ONLY display the DNS traffic. 
 
-3. Any problems I ran into were small, I don't think I had any issues after the DHCP service steps. So overall it went pretty smoothly. 
+3. I think I was more stuck on the first question but I hope I have it correct. I did ask classmates during the lab for help when needed.
 
 [LAB-06](https://docs.google.com/document/d/1KL402F6x2DNa-2W_UHuuNjc3yc5wJPeuTNXoZVGmjRc/edit?usp=sharing)
