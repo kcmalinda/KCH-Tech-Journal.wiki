@@ -1,4 +1,4 @@
-_****Working with System Logs and Parsing Threat Intell files****_
+_****Working with System Logs and Parsing Threat Intell files****_ (NOT DONE)
 
 A lot of the lab notes are directly on the document below, but in this lab, I installed and configured DHCP SERVER in Windows server 2019, added a new scope (a range of IP addresses that a DHCP server is configured to distribute), and from there on out it was pretty simple. All I did next was put information in from the previous DHCP server into the one I created on ad02, I technically created one on both ad01 and ad02, but ad02 is the correct machine to configure the DHCP server on for this lab. 
 
