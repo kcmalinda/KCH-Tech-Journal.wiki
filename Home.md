@@ -9,7 +9,7 @@
 
 * [[SEC-260]]
 
-* [[[SYS-350](https://github.com/kcmalinda/KCH-Tech-Journal/wiki/SYS%E2%80%90350)]]
+* [SYS-350](https://github.com/kcmalinda/KCH-Tech-Journal/wiki/SYS%E2%80%90350)]
 
 * [[NET-330]]
 
