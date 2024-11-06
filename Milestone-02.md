@@ -10,14 +10,14 @@ Documents used (for installation ad configuration steps):
 - VM NETWORK --> in settings (because we want DHCP address automatically)
 - Desktop Experience (when computer is on)
 
-**Important Commands: **
+**Important Commands:**
 
 - sconfig (in Windows powershell) --> used for managing and configurating Window Server installations
 - Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools
 - Install-ADDSForest -DomainName "kc.local"
 
 
-**Issues: **
+**Issues:**
 
 - ![{44AA5E77-F33F-438C-817D-F82EC5AA254C}](https://github.com/user-attachments/assets/b1891f7c-4f76-462a-a380-adb15dcf20ce) Error: Operating system not found 
 Solution: upload the ISO file again (go back to step 1): 
