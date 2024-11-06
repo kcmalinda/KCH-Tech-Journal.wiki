@@ -13,8 +13,6 @@
 
 * [SYS-350](https://github.com/kcmalinda/KCH-Tech-Journal/wiki/SYS%E2%80%90350)
 
-* [[NET-330]]
-
 * [[EXTRA CREDIT EVENTS/TASKS]]
 
 
