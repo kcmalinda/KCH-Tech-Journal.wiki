@@ -4,8 +4,7 @@ Unfortunately, I could not attend both events but came on Saturday from 1 pm to 
 I also forgot to take a selfie, but I have a photo of the event:
 
 
-
-*insert image*
+![C1810745-E19A-4F5C-BE50-5493E56635F6](https://github.com/user-attachments/assets/bfe57449-85d7-4b22-998e-b7c105678ae1)
 
 
 **Here are some photos of the merch I got from each station:**
