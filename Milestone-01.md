@@ -1,5 +1,5 @@
 
-**Overview: **
+**Overview:**
 In Milestone 1, I was able to set up and configure my Super 21 (SuperMicro server and emailed operator credentials). I accessed and installed ESXI 8x on this server and deployed basic services such as networking, firewall, and management virtual machine. 
 
 **Commands/Additional steps taken:**
