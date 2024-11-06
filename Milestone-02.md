@@ -3,6 +3,7 @@ Documents used (for installation ad configuration steps):
 
 - https://docs.google.com/document/d/1SvRtI2K1UF3lgpTUp_p_KTlKsEXbsXOXYDjPVvdyN6Q/edit?usp=sharing
 - https://docs.google.com/document/d/1oUx9cB-bK6oYNZHKzS6Ucj2QGjLABUvxUM3aqFcwy04/edit?tab=t.0#heading=h.gjdgxs
+- https://raw.githubusercontent.com/gmcyber/480share/master/ssh-prep.ps1 (Sysprep script)
 
 **Important VM configuration [DC1-350]--> domain controller:**
 
