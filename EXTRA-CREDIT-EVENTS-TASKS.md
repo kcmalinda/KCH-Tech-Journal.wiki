@@ -1,4 +1,4 @@
-**# Cyber Ready Symposium- Sat. Oct 26th**
+# **Cyber Ready Symposium- Sat. Oct 26th**
 
 Unfortunately, I could not attend both events but came on Saturday from 1 pm to 4 pm.
 I also forgot to take a selfie, but I have a photo of the event. 
