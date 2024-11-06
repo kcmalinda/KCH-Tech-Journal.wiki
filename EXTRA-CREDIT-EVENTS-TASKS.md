@@ -1,12 +1,19 @@
 # **Cyber Ready Symposium- Sat. Oct 26th**
 
 Unfortunately, I could not attend both events but came on Saturday from 1 pm to 4 pm.
-I also forgot to take a selfie, but I have a photo of the event. 
+I also forgot to take a selfie, but I have a photo of the event:
+
+
+
+*insert image*
 
 
 **Here are some photos of the merch I got from each station:**
 
 There were Digital forensics, Cyber security, Champlain online, and WICS booths available to learn more about clubs/programs offered here at Champlain
+
+
+*insert image*
 
 I saw some familiar students (from the past year(s)) who came to see the event, but four students talked about their current job role, what they hated/disliked doing (in college), and how that skill/learning experience helped them better prepare for their future careers. In short, they talked about the importance of Githubs and their tech journals. They also mentioned technical reports and technical writing and how that was significant later on in their life. 
 
