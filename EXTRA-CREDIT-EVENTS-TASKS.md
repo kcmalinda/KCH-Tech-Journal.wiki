@@ -11,12 +11,9 @@ I also forgot to take a selfie, but I have a photo of the event:
 
 There were Digital forensics, Cyber security, Champlain online, and WICS booths available to learn more about clubs/programs offered here at Champlain
 
-![IMG_5118](https://github.com/user-attachments/assets/bd2460a9-8f4b-4bac-864b-d55e00a2605e)
-
-
-![IMG_5118](https://github.com/user-attachments/assets/6d2d5ab7-3bae-4dfd-864a-27181129902c)
-
 (I think the fidget-toy/keychain was from directly outside of CCM, so not directly associated with the Cyber Ready Event). 
+
+![IMG_5118 (1)](https://github.com/user-attachments/assets/7df0705f-db8c-48c2-bad4-743803bdf49f)
 
 
 I saw some familiar students (from the past year(s)) who came to see the event, but four students talked about their current job role, what they hated/disliked doing (in college), and how that skill/learning experience helped them better prepare for their future careers. In short, they talked about the importance of Githubs and their tech journals. They also mentioned technical reports and technical writing and how that was significant later on in their life. 
