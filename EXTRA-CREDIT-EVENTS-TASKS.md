@@ -11,6 +11,9 @@ I also forgot to take a selfie, but I have a photo of the event:
 
 There were Digital forensics, Cyber security, Champlain online, and WICS booths available to learn more about clubs/programs offered here at Champlain
 
+<img width="482" alt="Screen Shot 2024-11-07 at 10 40 11 AM" src="https://github.com/user-attachments/assets/2c770388-0da2-417b-b43c-f20a411089b8">
+
+
 (I think the fidget-toy/keychain was from directly outside of CCM, so not directly associated with the Cyber Ready Event). 
 
 ![IMG_5118 (1)](https://github.com/user-attachments/assets/7df0705f-db8c-48c2-bad4-743803bdf49f)
