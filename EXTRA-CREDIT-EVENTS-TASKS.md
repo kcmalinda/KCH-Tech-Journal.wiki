@@ -9,12 +9,12 @@ I also forgot to take a selfie, but I have a photo of the event:
 
 **Here are some photos of the merch I got from each station:**
 
-There were Digital forensics, Cyber security, Champlain online, and WICS booths available to learn more about clubs/programs offered here at Champlain
+There were Digital forensics, Cyber security, Champlain online, and WICS booths available to learn more about clubs/programs offered here at Champlain.
 
 <img width="482" alt="Screen Shot 2024-11-07 at 10 40 11 AM" src="https://github.com/user-attachments/assets/2c770388-0da2-417b-b43c-f20a411089b8">
 
 
-(I think the fidget-toy/keychain was from directly outside of CCM, so not directly associated with the Cyber Ready Event). 
+(I think the fidget-toy/keychain was from directly outside of CCM, so it may not be directly associated with the Cyber Ready Event. But they were offering lemonade, coffee, tea, and candy I believe).
 
 
 
