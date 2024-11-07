@@ -23,18 +23,18 @@ I saw some familiar students (from the past year(s)) who came to see the event, 
 A student also mentioned how a Github Project made someone get a job (since it was the first item to show up in their LinkedIn profile). 
 One thing that was universal among the four students was that they had jobs/internships at the Leahy Center. Alumni coming to Champlain College shows students' passion for their jobs and alumni come back to also recruit people to work with them. This gives future Champlain students an opportunity to get a job and or be inspired to find a job in that specific field or company.
 
-One thing that stood out to me was part two of the event:
+One thing that stood out to me was part two of the event: 
 
 ![IMG_0924](https://github.com/user-attachments/assets/20e36c39-944d-4b51-ae76-d122daa21bed)
 
-Tips + mistakes:
+[1415] | Tips + mistakes:
 
 - Own up to your own mistakes 
 - Saying please and thank you goes a long way
 - Enjoy micro wins
 - Cannot earn success without help
 
-He also talked about AI and the misconceptions:
+Shaffick Mohammed also talked about AI and the misconceptions:
 
 - AI _does_ make mistakes
 - Fairness depends on the design (speaking about AI and how AI is and can be biased)
