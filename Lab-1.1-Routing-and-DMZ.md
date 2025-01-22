@@ -33,6 +33,7 @@ Purpose: join fw01 three network's interfaces to the appropriate networks and pr
 
 ![{16B96B4F-BDC6-47A5-80E9-C872B4B0B877}](https://github.com/user-attachments/assets/7543eb01-0690-4136-87de-da77bb374a9e)
  I had to add
+
 2. Configure hostname
 
 ![{68B72D98-4764-404D-8C2F-DB071FEBAFD4}](https://github.com/user-attachments/assets/6b4f8d21-37c1-4924-a053-eed841f9900c)
