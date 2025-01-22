@@ -127,7 +127,6 @@ You can check to see if rsyslog is listening appropriately to these ports:
 ![{7F8E614D-C47B-40BA-AC4C-FEB75E2D5F78}](https://github.com/user-attachments/assets/ca201efb-954f-437e-8bc3-05142a1c8d57)
 
 Rw0 1->SSH->web01->SSH->log01
-From rw01, use a SSH session to login to web01, from that SSH session login to log01.
 
 ## Testing:
 ![{F3DB5F31-8C18-4879-8427-8A3D3BDDB362}](https://github.com/user-attachments/assets/e759fcd8-633a-46de-8750-daadf0a7c423)
