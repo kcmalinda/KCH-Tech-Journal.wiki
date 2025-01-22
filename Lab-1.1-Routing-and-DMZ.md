@@ -70,8 +70,8 @@ set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 set system name-server 10.0.17.2
 commit -> save -> exit
 ping google.com - RUN AS TEST
-6. Set NAT rules
 
+6. Set NAT rules
 
 
 The SEC350-WAN interface on fw01 needs to be informed on how to get out to the internet.  We will set both the default gateway and DNS server to the SEC350-Gateway Firewall at 10.0.17.2.
