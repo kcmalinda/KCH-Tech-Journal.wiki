@@ -4,7 +4,8 @@ This week you will establish your technical journal landing page(s) for the cour
 
 This week you will at a minimum create:
 
-a course landing page
-a course journal page with this weeks course journal entries
-content on passive reconnaissance and tool usage
+* a course landing page
+* a course journal page with this weeks course journal entries
+* content on passive reconnaissance and tool usage
+
 Make sure you share your github repo and/or wiki with fpaligu or make it public and provide a single url as a submission.  I should quickly be able to navigate to your technical content on the course landing page as well as chronological journal.
