@@ -5,7 +5,7 @@ In this lab, we configured these virtual machines: RW "a computer that sits outs
 
 ***
 
-_RW01:_ [SEC350-WAN]
+# _RW01:_ [SEC350-WAN]
 1. Add sudo user: **sudo adduser kc**
 ![{F92A078F-15AB-47F4-B68D-786370B317BC}](https://github.com/user-attachments/assets/056a4bc5-6163-4fe6-a0f8-cd9f989d4218)
 **sudo usermod -aG sudo kc** < to upgrade user
@@ -25,8 +25,7 @@ Note: change champuser password for extra security using _passwd_
 
 
 ***
-
-_FW01: _
+# _FW01:_
 
 1. Add and set adapters in VSphere
 Purpose: join fw01 three network's interfaces to the appropriate networks and provide routing and NAT service to clients residing on those networks
@@ -79,7 +78,7 @@ The SEC350-WAN interface on fw01 needs to be informed on how to get out to the i
 
 Ping google: **ping -c1 google.com**
 
-_Web01:_
+# _Web01:_
 
 ![{FB22F1E7-B309-4444-88FF-F967A82FC596}](https://github.com/user-attachments/assets/3307e0ba-63b7-41fd-b256-5055f7d48ad6)
 
@@ -93,10 +92,20 @@ _Web01:_
 ![{07AD3182-AF69-4B04-9019-83B9E11CC8FE}](https://github.com/user-attachments/assets/6cb1fa98-9ab6-4a1b-b9a1-d0f2d5a9cbe5)
 
 6. Configure as rsyslog client
+![{C3F24417-3616-45D7-9CB6-4F695B8B16DD}](https://github.com/user-attachments/assets/05778875-c171-4895-8d6b-a915f0a820cb)
+
+
+On web01, use the local logger utility to send a syslog message: sudo systemctl restart rsyslog
+logger -t test TESTFROMWEB01TOLOG01
+
+on Log01: **sudo tail /var/log/messages**
+and that is when you will receive the test message from web01
+
+
 
 ***
 
-_Log01: _
+# _Log01:_
 
 ![{D9DB4936-46F5-475A-888D-E6A4F7E3E7D9}](https://github.com/user-attachments/assets/c373294a-4f24-4436-8182-fadb12286e37)
 
@@ -105,8 +114,20 @@ _Log01: _
 3. Set ip configuration (static) including Gateway and DNS
 4. Set firewall rules
 5. Configure as rsyslog server
+![{E2AB501A-5A7F-491E-B61A-AD793550D387}](https://github.com/user-attachments/assets/e193af66-baec-49e8-81b0-279e9c696465)
 
-extra:
+
+You can check to see if rsyslog is listening appropriately to these ports:
+![{531C1A71-37C5-45A9-A6A8-E42D78F29D94}](https://github.com/user-attachments/assets/28a7786a-7a8c-4e51-9a02-31aeeb9a305d)
+
+***
+
+## Extra:
 ![{7F8E614D-C47B-40BA-AC4C-FEB75E2D5F78}](https://github.com/user-attachments/assets/ca201efb-954f-437e-8bc3-05142a1c8d57)
 
+Rw0 1->SSH->web01->SSH->log01
+From rw01, use a SSH session to login to web01, from that SSH session login to log01.
+
+## Testing:
+![{F3DB5F31-8C18-4879-8427-8A3D3BDDB362}](https://github.com/user-attachments/assets/e759fcd8-633a-46de-8750-daadf0a7c423)
 
