@@ -1,4 +1,6 @@
-This week you will establish your technical journal landing page(s) for the course.  Refer to the following [TechJournal-1.docx](https://champlain.instructure.com/courses/2409450/files/339311809?wrap=1)[ Download TechJournal-1.docx](https://champlain.instructure.com/courses/2409450/files/339311809/download?download_frd=1)for a reminder.
+This week you will establish your technical journal landing page(s) for the course.  Refer to the following 
+
+[TechJournal-1.docx](https://champlain.instructure.com/courses/2409450/files/339311809?wrap=1)[ Download TechJournal-1.docx](https://champlain.instructure.com/courses/2409450/files/339311809/download?download_frd=1)for a reminder.
 
 This week you will at a minimum create:
 
