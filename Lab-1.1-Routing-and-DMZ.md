@@ -1,7 +1,7 @@
 Link to document: [Lab 1.1 | Routing and DMZ](https://docs.google.com/document/d/193ZjyiKd8mYC6Wqv9J1NeZeKl1AOQ3PCtP7cZ33MLaA/edit?tab=t.0)
 
 
-In this lab, we configured these virtual machines: RW "a computer that sits outside your organizations network, FW "vyos firewall that connects SEC-350 (ISP),DMZ, and LAN Networks, Web01 which is the organizations CENTOS web server **in the DMZ**, Log01 which is the organization's CentOS log server (in DMZ for now)
+In this lab, we configured these virtual machines: RW "a computer that sits outside your organizations network, FW "vyos firewall that connects SEC-350 (ISP), DMZ, and LAN Networks, Web01 which is the organizations CENTOS web server **in the DMZ**, Log01 which is the organization's CentOS log server (in DMZ for now)
 
 ***
 
