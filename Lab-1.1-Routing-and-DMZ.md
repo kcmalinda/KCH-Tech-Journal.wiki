@@ -97,8 +97,9 @@ Ping google: **ping -c1 google.com**
 
 --
 On _web01_, use the local logger utility to send a syslog message:
-** sudo systemctl restart rsyslog **
-**logger -t test TESTFROMWEB01TOLOG01 **
+
+**sudo systemctl restart rsyslog**
+**logger -t test TESTFROMWEB01TOLOG01**
 
 on _Log01_: 
 
