@@ -95,12 +95,16 @@ Ping google: **ping -c1 google.com**
 6. Configure as rsyslog client
 ![{C3F24417-3616-45D7-9CB6-4F695B8B16DD}](https://github.com/user-attachments/assets/05778875-c171-4895-8d6b-a915f0a820cb)
 
+--
+On _web01_, use the local logger utility to send a syslog message:
+** sudo systemctl restart rsyslog **
+**logger -t test TESTFROMWEB01TOLOG01 **
 
-On web01, use the local logger utility to send a syslog message: sudo systemctl restart rsyslog
-logger -t test TESTFROMWEB01TOLOG01
+on _Log01_: 
 
-on Log01: **sudo tail /var/log/messages**
-and that is when you will receive the test message from web01
+**sudo tail /var/log/messages**
+
+and that is when you will receive the test message from web01.
 
 
 
