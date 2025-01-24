@@ -1,9 +1,13 @@
 # Company - Lake Champlain Chocolates
-Related Information:
-https://www.lakechamplainchocolates.com/ - [insert ip]
-(802) 864-1807
-(802) 862-5185	
-(802) 253-9591
+
+**Related Information:**
+**https://www.lakechamplainchocolates.com/ - [insert ip]**
+
+***
+
+1. (802) 864-1807
+2. (802) 862-5185	
+3. (802) 253-9591
 [info@lakechamplainchocolates.com](mailto:info@lakechamplainchocolates.com)
 The website uses Comcast based in [STATE]. This leads me to believe this website is hosted in [STATE]
 
