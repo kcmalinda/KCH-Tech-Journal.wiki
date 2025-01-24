@@ -40,11 +40,11 @@ I used these websites for vulnerability detection (free version)
 3. Site: Immuniweb https://www.immuniweb.com/websec/ goes into depth about the overall score of the website’s security to the cookies and what vulnerabilities they could have. 
 
 ***
-Vocabulary:
+## Vocabulary:
 
-**Networks to scan:**I would need to travel to Lake Champlain Chocolates and get more intel on their infrastructure/internal network layout. Without being there/having the resources to infiltrate it would be hard to have access to this information.
+**Networks to scan:** I would need to travel to Lake Champlain Chocolates and get more intel on their infrastructure/internal network layout. Without being there/having the resources to infiltrate it would be hard to have access to this information.
 
-**Systems to scan:**We scanned the URL of LCC on HostedScan and got the scans for 0 risks detected. (Kali would not use Metagoo properly, it wouldn't put the correct file in the right path once created).
+**Systems to scan:** We scanned the URL of LCC on HostedScan and got the scans for 0 risks detected. (Kali would not use Metagoo properly, it wouldn't put the correct file in the right path once created).
 
 **Data on applications:** This is the information related to how applications use and interact with data. Basically how applications handle and utilize data. 
 
