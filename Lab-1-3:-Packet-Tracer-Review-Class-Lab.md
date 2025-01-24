@@ -14,7 +14,7 @@ Notes: Doing the hardware lab-1 has helped me complete this lab. More informatio
 
 ***
 
-Additional commands/instructions:
+## **Additional commands/instructions:**
 
 Practice Saving Router config
 1. Go back to Real-Time mode (clock)
