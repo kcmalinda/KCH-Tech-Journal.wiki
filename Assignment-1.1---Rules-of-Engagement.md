@@ -1,6 +1,6 @@
 **# SEC-335 Pen Testing: Week 1 - Assignment 1**
 
-**## Summary:**
+## **Summary:**
 
 **Review section 1.5.2 (a-i) Conducting the Pen Test.  **
 **What is the focus and intent of these steps?  What seems to be the priorities? **
