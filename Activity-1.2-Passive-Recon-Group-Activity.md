@@ -24,11 +24,11 @@ You can try the options:
 Using the command “theHarvester -d [www.lakechamplainchocolates.com](http://www.lakechamplainchocolates.com/) -b all” multiple interesting pieces of information were found.
 
 ***
-Metagoofil is a script that runs on Kali to find and download public documents (e.g. pdf, docx) for a given domain.  Then, the script Exiftool can be used to analyze the metadata for interesting information such as dates, authors, version #'s, e-mail addresses. As seen in the photo below.
+Metagoofil is a script that runs on Kali to find and download public documents (e.g. pdf, docx) for a given domain.  Then, the script Exiftool can be used to analyze the metadata for interesting information such as dates, authors, version #'s, e-mail addresses. As seen in the photo to the right -->
 ![{545F34CF-A038-40E6-8BDC-0E9106275668}](https://github.com/user-attachments/assets/7f48cd72-a378-4472-bf8b-74bfe8287909)
 
 ***
-I used for vulnerability detection (free version)
+I used these websites for vulnerability detection (free version)
 1. [http://www.powersearchingwithgoogle.com/course/aps/skills: ](http://www.powersearchingwithgoogle.com/course/aps/skills) meant to find information quickly and accurately using some of the most advanced tools available to find the right information when stakes are high.
 2. Site: OWASP ZAP Online scan [this “free” one probably wanted us to pay for more of their services] https://hostedscan.com/owasp-vulnerability-scan
 3. Site: Immuniweb https://www.immuniweb.com/websec/ goes into depth about the overall score of the website’s security to the cookies and what vulnerabilities they could have. 
@@ -40,7 +40,7 @@ Vocabulary:
 
 **Systems to scan: **We scanned the URL of LCC on HostedScan and got the scans for 0 risks detected. (Kali would not use Metagoo properly, it wouldn't put the correct file in the right path once created).
 
-**Data on applications:** this is the information related to how applications use and interact with data. Basically how applications handle and utilize data. 
+**Data on applications:** This is the information related to how applications use and interact with data. Basically how applications handle and utilize data. 
 
 **Data on security systems:** The purpose of security systems is to protect people, property, and information from threats and risks, prevent unauthorized access, and deter criminal activity. This information could be valuable to managing an organization
 Individuals to target (social engineering): Individuals targeted by social engineering are people who have valuable information or access to resources that the attacker wants. Attackers choose targets through research, exploit human psychology (like fear), and pose as someone trustworthy, for example. 
