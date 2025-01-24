@@ -13,4 +13,4 @@
 
 Successful Google Remote DesktoP:
 
-![{71DF02D1-4456-406B-940E-843A4966C6CF}](https://github.com/user-attachments/assets/75350322-6580-4dc8-a225-bdfec3af2d28)
+![{D0026C75-F562-4D0D-AB05-B6239D16E8C6}](https://github.com/user-attachments/assets/4790e4d2-a853-424f-8d3a-8e0077d5683a)
