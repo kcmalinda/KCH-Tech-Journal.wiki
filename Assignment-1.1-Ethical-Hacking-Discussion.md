@@ -15,3 +15,5 @@ To ensure the process is repeatable and useful to the client, a timeline or list
 
 **4. Clearly defined scope:**
 Outlining exactly which devices, systems, networks, etc. are allowed for testing and engagement. 
+
+***
