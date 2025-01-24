@@ -1,12 +1,12 @@
-**## Deliverable 1:**
+## **Deliverable 1:**
 
 
-Ping from Laptop to Server:
+**Ping from Laptop to Server:**
 ![{0485BE03-5708-4BD4-8D7F-A2DD83608705}](https://github.com/user-attachments/assets/76e44452-a25c-49a1-8d9e-db64187854e0)
 
-**## Deliverable 2:**
+## **Deliverable 2:**
 
-HTTP Packet:
+**HTTP Packet:**
 
 ![{8F567C16-7AEA-457A-8318-9D92CE842321}](https://github.com/user-attachments/assets/494da8b6-9654-411f-aa3f-3c4822ba4613)
 
