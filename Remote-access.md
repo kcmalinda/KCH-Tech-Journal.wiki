@@ -1,4 +1,4 @@
-**# Remote Access**
+# **Remote Access**
 In order to reduce lab dependencies, we are going to do many of our exercises using vCenter resources that are accessed remotely via either a web browser or desktop client you use here in class or at home.
 
 This class has been provided with Virtual Desktop Infrastructure (VDI) Access.  Your first step is to go to https://viewportal.champlain.edu/
