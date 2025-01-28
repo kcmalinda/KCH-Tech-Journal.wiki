@@ -15,19 +15,20 @@ Identifying NET and HOST ID's (EXAMPLES):
 ## **IPV4 versus IPv6:**
  
 **Pros (IPV6):**
-Slightly more effective and efficient to internet routing traffic
-Higher amount of unique addresses (4x's higher 
-Cons (IPV6):
-Not widely accepted in the internet community
-Longer/harder to integrate ipv6 as ipv4 fits and works for most devices
+* Slightly more effective and efficient to internet routing traffic
+* Higher amount of unique addresses (4x's higher 
+
+**Cons (IPV6):**
+* Not widely accepted in the internet community
+* Longer/harder to integrate ipv6 as ipv4 fits and works for most devices
 ------------------------
-### **Pros (IPV4):**
-Since IPV4 has older than IPV6, plenty systems already support and function using IPV4 with easy access to support
-IPv4 consumes less memory cache to store and 
+**Pros (IPV4):**
+* Since IPV4 has older than IPV6, plenty systems already support and function using IPV4 with easy access to support
+* IPv4 consumes less memory cache to store and 
  
-### **Cons (IPV4):**
-Less effective when compared to IPV6 
-System management price is higher than IPv6 making this system (IPV4) complex and highly labor focused
+**Cons (IPV4):**
+* Less effective when compared to IPV6 
+* System management price is higher than IPv6 making this system (IPV4) complex and highly labor focused
 Limitations of the number of addresses. There are more and more users daily of IPV4, so even 4 billion is not enough
 
 Source(s):
