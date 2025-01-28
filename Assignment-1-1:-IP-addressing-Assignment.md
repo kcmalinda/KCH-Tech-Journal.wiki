@@ -1,4 +1,4 @@
-# **This assignment was an overview of the NET-150 and previous classes practicing binary conversion with subnetmasks and IP addresses and identifying the net and host ID's.**
+# **This assignment was an overview of the NET-150 and previous classes practicing binary conversion with subnet masks and IP addresses and identifying the net and host ID's.**
 
 
 ***
