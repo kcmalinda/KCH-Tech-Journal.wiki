@@ -40,4 +40,4 @@ I am sure this is due to memory issues and the fact that there were many people 
 ***
 
 The solution to this error was (waiting a few days) clearing the cache. 
-Resolution: to clear page pagecache, dentries, and inodes: _sudo sync; echo 3 > /proc/sys/vm/drop_caches_
+Resolution: to clear page pagecache, dentries, and inodes: **_sudo sync; echo 3 > /proc/sys/vm/drop_caches_**
