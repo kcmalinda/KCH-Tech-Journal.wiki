@@ -1,4 +1,4 @@
-# I will do a brief overview of milestone 1, but the rest will be located on Google Docs, which the professor has access to. [Milestone 1 notes](https://docs.google.com/document/d/1xqohAgLW61U4l0-uE9xk44ptpCRYPJzO3ET_cLZtS34/edit?mode=html&tab=t.0)
+I will do a brief overview of milestone 1, but the rest will be located on Google Docs, which the professor has access to. [Milestone 1 notes](https://docs.google.com/document/d/1xqohAgLW61U4l0-uE9xk44ptpCRYPJzO3ET_cLZtS34/edit?mode=html&tab=t.0)
 
 ## Overview: In Milestone 1, I successfully set up and configured my Super 6 (SuperMicro server) and emailed the operator credentials. I accessed and installed ESXI 8x on this server and deployed basic services such as networking, firewall, and management virtual machine.
 
