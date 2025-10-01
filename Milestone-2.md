@@ -16,6 +16,7 @@ Documents used (for installation ad configuration steps):
 - sconfig (in Windows powershell) --> used for managing and configurating Window Server installations
 - Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools
 - Install-ADDSForest -DomainName "kc.local"
+(you can also complete this on Server manager by adding roles under the manage tab). 
 
 
 **Issues:**
@@ -24,7 +25,7 @@ Documents used (for installation ad configuration steps):
 Solution: upload the ISO file again (go back to step 1): 
 
 - Go to your datastore browser, click into the ISOs folder
-Select upload, then navigate to X:\ISOs\F24\SYS-350
+Select upload, then navigate to X:\ISOs\F25\SYS-350
 Upload WinServer and VCSA ISOs
 (ISO IN FILE, UPLOAD IN DATASTORE 1)
 
