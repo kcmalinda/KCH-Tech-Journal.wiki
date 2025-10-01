@@ -42,3 +42,9 @@ Install-ADDSForest -DomainName "kc.local"
 Computer will reboot when Forest is done installing
 
 [A] for Yes to all to confirm that kc.local is my domain controller and restarts when operation is complete. 
+
+Lastly, my issue was and still is with the hostname. During the downloading process of VCenter, I was not able to use my hostname (super6.kc.local), so I used my ip address instead. I did check my DNS records on my mgmt box, but everything looks correct.  I will update this when I am able to find out how to fix this error. 
+Picture of the error:
+
+
+<img width="865" height="314" alt="unnamed" src="https://github.com/user-attachments/assets/fd1c05c1-1ae6-4648-9dc0-b1c569e4fe46" />
