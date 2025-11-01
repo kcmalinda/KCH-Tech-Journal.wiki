@@ -1,4 +1,4 @@
-** Milestone 3 - Additional Networks & Services**
+# **Milestone 3 - Additional Networks & Services**
 Find out more in-depth information at this link: [Milestone 3](https://docs.google.com/document/d/1yPstLGyoE1C-U63h4tQsjoaYD_0s5Qv5-RJAaJ8YWpM/edit?tab=t.ksmh4ejc9h52)
 
 In this milestone, we made two new network interfaces and had two new machines that were connected to these interfaces. We had to set firewall rules in order to access the web, other machines, webpages, and we also had to use some rules to block access.
