@@ -1,4 +1,4 @@
-# Milestone 3 - Additional Networks & Services
+**# Milestone 3 - Additional Networks & Services**
 Find out more in-depth information at this link: [Milestone 3](https://docs.google.com/document/d/1yPstLGyoE1C-U63h4tQsjoaYD_0s5Qv5-RJAaJ8YWpM/edit?tab=t.ksmh4ejc9h52)
 
 In this milestone, we made two new network interfaces and had two new machines that were connected to these interfaces. We had to set firewall rules in order to access the web, other machines, webpages, and we also had to use some rules to block access.
@@ -11,7 +11,7 @@ Here are my firewall rules for each interface:
 <img width="934" height="484" alt="{D1C2FCCE-AB12-4B72-9C3E-4327EDFCE584}" src="https://github.com/user-attachments/assets/a46104b3-165f-4770-9993-c676e5211177" />
 
 ***
-Overall had issues with DNS as I could _sometimes_ connect the internet or ping 8.8.8.8.
+**Overall had issues with DNS as I could _sometimes_ connect the internet or ping 8.8.8.8.**
 
 <img width="649" height="733" alt="{D9B23B31-394F-47A6-B929-50F2952386E3}" src="https://github.com/user-attachments/assets/8ee45f48-124c-4539-9a1c-b029ad22d635" />
 
