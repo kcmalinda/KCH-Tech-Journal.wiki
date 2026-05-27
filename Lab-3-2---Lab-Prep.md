@@ -18,7 +18,8 @@ After configuring the IP addresses, go to East-Core-Switch (in the CLI tab) and 
 
 `interface vlan 1 `
 `ip address 10.25.10.1 255.255.255.0`
-`no shutdown` --> this is because the VLAN 1 interface is disabled (or shut down by default) 
+`no shutdown` --> this is because the VLAN 1 interface is disabled (or shut down by default)
+
 `exit`
 
 `end`
