@@ -1,6 +1,6 @@
 - After enabling the DHCP server on the server we created in the previous lab, we create server pools for each department
 
-(insert image)
+<img width="639" height="562" alt="image" src="https://github.com/user-attachments/assets/d2666265-d5c4-46bc-b611-99929c2fc83f" />
 
 - Now we are going to test the DHCP Server
 Goal: the new workstation should be able to get an ip address from the DHCP servers
@@ -22,4 +22,5 @@ Now we have to click the PC to enable/use DHCP
 At this point, we will do another verification and go to the command prompt and use the command: `ipconfig` You should be able to see the VLAN pool 1!! YAY
 
 
+<img width="524" height="496" alt="image" src="https://github.com/user-attachments/assets/e030a5e5-449b-4e98-b499-7abd218966c9" />
 
