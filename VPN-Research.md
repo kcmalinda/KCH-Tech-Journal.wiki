@@ -11,6 +11,6 @@ The answer is: 65,536 IPv6 subnets, which is calculated using the formula: 2^16.
 
 
 
-<img width="3024" height="4032" alt="IMG_0940" src="https://github.com/user-attachments/assets/950d6fd1-cdaa-45d8-946c-454a3d7551d3" />
+<img width="3024" height="3032" alt="IMG_0940" src="https://github.com/user-attachments/assets/950d6fd1-cdaa-45d8-946c-454a3d7551d3" />
 
 
