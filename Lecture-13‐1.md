@@ -1,6 +1,9 @@
 Notes (will be converted to text):
 
-12. Champlain has been assigned a global prefix of 2620:E4:C000 using standard allocation. How many IPv6 subnets can be on the Champlain network?
+12. Champlain has been assigned a global prefix of 2620:E4:C000 using standard allocation.
+ 
+
+How many IPv6 subnets can be on the Champlain network?
 
 Global prefix: 48
 Subnet: 16
