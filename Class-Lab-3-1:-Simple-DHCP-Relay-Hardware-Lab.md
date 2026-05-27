@@ -23,7 +23,9 @@ Additional notes/commands used:
 1. ip addr
 2. (commands to configure DHCP server):
 <img width="683" height="536" alt="image" src="https://github.com/user-attachments/assets/94379ecd-a455-42e3-b34f-7f127ef54e57" />
+
 3. sudo systemctl start isc-dhcp-server
+
 4. Update Cisco router with "ip helper-address" on the Foster interface using the ip address of the DHCP server (e.g. 192.168.1.100)
 
 Google document:
