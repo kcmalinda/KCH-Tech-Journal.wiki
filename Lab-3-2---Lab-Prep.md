@@ -25,7 +25,7 @@ After configuring the IP addresses, go to East-Core-Switch (in the CLI tab) and 
 
 `copy running-config startup-config`
 
-## after this prompt, you can just click enter
+# After this prompt, you can just click enter
 
 After this, we will connect generic server0 to Eastcoreswitch0 using a copper straight-through and ping the ip address on Sever0. 
  
