@@ -27,7 +27,7 @@ Go to the command terminal in your multi-layer switch --> (WEST-MLS) and repeat 
 
 `interface vlan 100`
 `ip address 192.168.10.1 255.255.255.0`
-`no shut down`
+`no shutdown`
 `exit`
 
 `interface vlan 110`
@@ -35,9 +35,27 @@ Go to the command terminal in your multi-layer switch --> (WEST-MLS) and repeat 
 `no shut down`
 `exit`
 
-***
 
 Now you will repeat this for your two other MLS.
+
+
+***
+
+
+Now it is time to configure Trunk Ports:
+
+
+
+
+
+***
+
+
+Extra note: deleting a vlan (if i make a mistake): 
+
+`enable`
+`configure terminal`
+`no vlan 100`
 
 
 
