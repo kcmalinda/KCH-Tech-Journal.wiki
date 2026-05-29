@@ -44,3 +44,4 @@ ip address 10.25.40.1 255.255.255.0
 no shutdown
 
 
+CONFIGURE THE IP's for the PC's
