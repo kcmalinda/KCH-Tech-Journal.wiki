@@ -59,6 +59,25 @@ Configuring access ports and VLANS:
 
 
 ***
+On CLI on **South-west** and **North-west** switches configure trunk ports to MLS:
+
+`interface fa0/1` (as North-SW)
+`interface fa0/2` (as South-SW) 
+
+`switchport mode-trunk`
+`no shutdown`
+
+SAVE:
+
+end
+copy-running-config startup-config
+
+Repeat this for the South switch!
+
+***
+Finally, you will connect the cables using straight-through for the PC's to the MLS  
+
+***
 
 
 Extra note: deleting a VLAN (if I make a mistake): 
