@@ -75,7 +75,7 @@ copy-running-config startup-config
 Repeat this for the South switch!
 
 ***
-Finally, you will connect the cables using straight-through for the PC's to the MLS  
+Finally, you will connect the cables using straight-through for the PC's to the MLS and configure the PC IP address to test connectivity. 
 
 ***
 
