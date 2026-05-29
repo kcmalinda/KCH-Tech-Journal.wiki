@@ -45,3 +45,6 @@ no shutdown
 
 
 CONFIGURE THE IP's for the PC's
+I messed it up a little, but make sure the datacenter is configured correctly:
+
+<img width="519" height="224" alt="image" src="https://github.com/user-attachments/assets/6c3238dd-483e-4e72-a404-3ff4bdd9bfbd" />
