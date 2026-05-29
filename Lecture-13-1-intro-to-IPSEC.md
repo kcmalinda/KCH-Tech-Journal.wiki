@@ -4,7 +4,7 @@
 
 2. Which of the following methods is the most efficient for encrypting communications across the internet between 2 sites of the same organization? 
 
-**IPSEC**
+**IPSEC ESP**
 
 3. Is IP a protocol?
 
