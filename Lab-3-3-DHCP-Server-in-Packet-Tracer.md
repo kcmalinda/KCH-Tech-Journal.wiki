@@ -24,3 +24,23 @@ At this point, we will do another verification and go to the command prompt and 
 
 <img width="524" height="496" alt="image" src="https://github.com/user-attachments/assets/e030a5e5-449b-4e98-b499-7abd218966c9" />
 
+Now we have to configure DHCP relay --> we repeat this process for each user VLAN:
+
+**Commands done in East Core Switch:**
+
+`enable`
+`configure terminal`
+
+`interface vlan 100` --> change this base on each VLAN #
+`ip address 10.25.11.1 255.255.255.0`
+`ip helper-address 10.25.10.2`
+`no shutdown`
+
+10.25.11.1 = gateway for Facstaff (changes)
+10.25.10.2 = DHCP server on VLAN 1 (this stays the same)
+
+
+
+
+
+
