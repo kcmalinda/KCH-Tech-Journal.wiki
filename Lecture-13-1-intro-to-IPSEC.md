@@ -11,5 +11,9 @@
 **IPSEC IS A PROTOCOL SUITE; THERE IS NO IPSEC PROTOCOL, AND AN IPSEC CONNECTION IS MADE UP OF MULTIPLE PROTOCOLS. **
 
 4. 
+<img width="858" height="903" alt="image" src="https://github.com/user-attachments/assets/9f293926-6f60-41e6-9610-f1014d2bea31" />
+
+PC IS 1.1.1.5
+Server is 4.4.4.5 these are the inner packets IPs and the outer packet IP's are Site A BIG IP and SITE BIG  IP
 
 5. 
